@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <img src="./picture/black-motorcycle-on-dark-background-600nw-1678269436.webp" alt="" class="img">
+
+    <div id="calculator">
+        <input id="input" readonly>
+        <div id="key">
+            <button onclick="clearDisplay('')">AC</button>
+            <button onclick="del()"><i class="bi bi-backspace-fill"></i></button>
+            <button onclick="calculateNumber('%')">%</button>
+            <button onclick="calculateNumber('/')">÷</button>
+            <button onclick="calculateNumber('9')">9</button>
+            <button onclick="calculateNumber('7')">7</button>
+            <button onclick="calculateNumber('8')">8</button>
+            <button onclick="calculateNumber('*')">x</button>
+            <button onclick="calculateNumber('6')">6</button>
+            <button onclick="calculateNumber('4')">4</button>
+            <button onclick="calculateNumber('5')">5</button>
+            <button onclick="calculateNumber('-')">-</button>
+            <button onclick="calculateNumber('3')">3</button>
+            <button onclick="calculateNumber('1')">1</button>
+            <button onclick="calculateNumber('2')">2</button>
+            <button onclick="calculateNumber('+')">+</button>
+            <button onclick="calculateNumber('.')">.</button>
+            <button onclick="calculateNumber('0')">0</button>
+            <button onclick="toggleSign('+/-')">+/-</button>
+            <button onclick="calculate('=')">=</button>
+
+
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
